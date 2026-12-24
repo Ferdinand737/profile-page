@@ -7,8 +7,9 @@ cd ~/profile-page
 git reset --hard HEAD
 git pull origin master
 
-# Rebuild and restart the Docker container
-docker compose up -d --build
+# Rebuild with fresh base images and restart the Docker container
+docker compose build --pull
+docker compose up -d
 
 # Display status
 docker compose ps
